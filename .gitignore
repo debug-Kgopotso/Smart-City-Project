@@ -1,0 +1,14 @@
+@"
+build/
+dist/
+nbproject/private/
+*.class
+*.jar
+*.war
+"@ | Set-Content -Encoding utf8 .gitignore
+build/
+dist/
+nbproject/private/
+*.class
+*.jar
+*.war
